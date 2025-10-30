@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar System Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="solar_container">
+    <header>
+      <h1>SOLAR EXPLORER</h1>
+      <p>Explore the planets of our Solar System</p>
+    </header>
+
+    <nav class="planet_menu">
+      <ul>
+        <li data-planet="mercury">Mercury</li>
+        <li data-planet="venus">Venus</li>
+        <li data-planet="earth">Earth</li>
+        <li data-planet="mars">Mars</li>
+        <li data-planet="jupiter" class="active">Jupiter</li>
+        <li data-planet="saturn">Saturn</li>
+        <li data-planet="uranus">Uranus</li>
+        <li data-planet="neptune">Neptune</li>
+      </ul>
+    </nav>
+
+    <main class="solar_system">
+      <div class="planet" id="planetDisplay">
+        <h2 id="planetName">JUPITER</h2>
+        <div class="planet_glow"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
